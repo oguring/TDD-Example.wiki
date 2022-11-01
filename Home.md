@@ -1,6 +1,8 @@
 # TDD
 ![fig 1. How TDD Works](https://github.com/oguring/TDD-Example/blob/main/assets/How-TDD-Works.png)
 
+TDD에 대해 각 커밋에 맞추어 설명합니다.
+#1 의 리뷰를 읽어보면서 TDD를 이해해보아요.
 
 https://github.com/oguring/TDD-Example/actions
 해당 기록들이 일주일동안만 보관 가능하므로 pytest 부분만 기록해두었습니다.
