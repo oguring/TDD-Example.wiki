@@ -1,4 +1,6 @@
-# Log 모음
+# TDD
+![fig 1. How TDD Works](/assets/How-TDD-Works.png)
+
 
 https://github.com/oguring/TDD-Example/actions
 해당 기록들이 일주일동안만 보관 가능하므로 pytest 부분만 기록해두었습니다.
