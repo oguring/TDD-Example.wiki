@@ -1,5 +1,5 @@
 # TDD
-![fig 1. How TDD Works](/assets/How-TDD-Works.png)
+![fig 1. How TDD Works](https://github.com/oguring/TDD-Example/blob/main/assets/How-TDD-Works.png)
 
 
 https://github.com/oguring/TDD-Example/actions
