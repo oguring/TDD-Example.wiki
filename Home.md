@@ -3,12 +3,22 @@
 
 TDD에 대해 각 커밋에 맞추어 설명합니다.
 
-[#1](https://github.com/oguring/TDD-Example/pull/1) 의 리뷰를 읽어보면서 TDD를 이해해보아요.
+[#1](https://github.com/oguring/TDD-Example/pull/1) 의 리뷰와 함께 읽어보면서 TDD를 이해해보아요.
 
 https://github.com/oguring/TDD-Example/actions
+
 해당 기록들이 일주일동안만 보관 가능하므로 pytest 부분만 기록해두었습니다.
 
 ## [1번 로그](https://github.com/oguring/TDD-Example/actions/runs/3372148775/jobs/5595234752)
+
+TDD는 Red, Green, Refactoring 세 단계를 거치며 기본적으로 기능을 추가하고자 했을때
+
+간단한 Unit Test Code 부터 작성하면서 시작합니다.
+
+1번 로그는 oguring 의 initial commit 으로 CI workflow를 만드는 것 부터 시작합니다.
+
+workflow 만드는 법은 github action 을 공부해보는 것을 추천드립니다.
+
 ```bash
 2022-11-01T19:10:34.2214703Z ##[group]Run source venv/bin/activate
 2022-11-01T19:10:34.2214979Z [36;1msource venv/bin/activate[0m
@@ -32,6 +42,12 @@ https://github.com/oguring/TDD-Example/actions
 ```
 
 ## [2번 로그](https://github.com/oguring/TDD-Example/actions/runs/3372679153/jobs/5596389419)
+CI 전문가가 workflow를 설계하고 만들어 주었다면
+
+당신은 test code를 작성하고 실패하는 것을 볼 수 있습니다.
+
+math.py 자체가 존재하지 않아 에러(Red)가 나는 것을 확인할 수 있습니다.
+
 ```bash
 2022-11-01T20:33:34.8831617Z ##[group]Run source venv/bin/activate
 2022-11-01T20:33:34.8831941Z [36;1msource venv/bin/activate[0m
@@ -68,6 +84,11 @@ https://github.com/oguring/TDD-Example/actions
 ```
 
 ## [3번 로그](https://github.com/oguring/TDD-Example/actions/runs/3372692363/jobs/5596417685)
+
+Green 단계입니다. 기능을 구현하여 (여기서는 ```return a```) 테스트를 통과합니다.
+
+이 부분 부터 동료의 코드 리뷰가 시작될 것 입니다.
+
 ```bash
 2022-11-01T20:35:37.5515511Z ##[group]Run source venv/bin/activate
 2022-11-01T20:35:37.5515880Z [36;1msource venv/bin/activate[0m
@@ -92,6 +113,9 @@ https://github.com/oguring/TDD-Example/actions
 ```
 
 ## [4번 로그](https://github.com/oguring/TDD-Example/actions/runs/3372743925/jobs/5596529010)
+
+Refactoring 단계입니다. 통과한 코드에 대해 좀 더 보기 좋은 코드를 작성하도록 합니다.
+
 ```bash
 2022-11-01T20:43:42.8945777Z ##[group]Run source venv/bin/activate
 2022-11-01T20:43:42.8946313Z [36;1msource venv/bin/activate[0m
@@ -116,6 +140,9 @@ https://github.com/oguring/TDD-Example/actions
 ```
 
 ## [5번 로그](https://github.com/oguring/TDD-Example/actions/runs/3372754890/jobs/5596551253)
+
+다시 Red 단계입니다. 동료가 지적해준 대로, min(1, 2) 뿐만 아니라 min(2, 1) 도 추가하여 실패하는 것을 확인할 수 있습니다.
+
 ```bash
 2022-11-01T20:45:27.9236645Z ##[group]Run source venv/bin/activate
 2022-11-01T20:45:27.9237220Z [36;1msource venv/bin/activate[0m
@@ -157,6 +184,12 @@ https://github.com/oguring/TDD-Example/actions
 ```
 
 ## [6번 로그](https://github.com/oguring/TDD-Example/actions/runs/3372780207/jobs/5596607027)
+다시 Green 단계입니다.
+
+코딩하는 사람에 따라 Green 과 동시에 refactoring 을 같이 진행하는 경우도 있습니다.
+
+꼭 workflow를 통해 검증받는것이 아닌, 본인 컴퓨터에서 테스트하고 refactoring을 즉시 진행해도 그 또한 TDD라고 볼 수 있기 때문입니다.
+
 ```bash
 2022-11-01T20:49:40.6170171Z ##[group]Run source venv/bin/activate
 2022-11-01T20:49:40.6170881Z [36;1msource venv/bin/activate[0m
@@ -181,6 +214,12 @@ https://github.com/oguring/TDD-Example/actions
 ```
 
 ## [7번 로그](https://github.com/oguring/TDD-Example/actions/runs/3372849153/jobs/5596756409)
+Red 단계에 진입합니다.
+
+이번엔 positive test 뿐만 아니라, TypeError 등을 검사하는 negative test도 추가하였습니다.
+
+좀 더 코너케이스를 핸들링 할 수 있는지, 예외처리를 잘 하는지 검사하는 과정입니다.
+
 ```bash
 2022-11-01T21:00:36.9289457Z ##[group]Run source venv/bin/activate
 2022-11-01T21:00:36.9290241Z [36;1msource venv/bin/activate[0m
@@ -221,6 +260,11 @@ https://github.com/oguring/TDD-Example/actions
 ```
 
 ## [8번 로그](https://github.com/oguring/TDD-Example/actions/runs/3372879544/jobs/5596824697)
+
+다시 Green 단계입니다.
+
+예외처리를 추가해주고 나서 테스트를 통과합니다.
+
 ```bash
 2022-11-01T21:05:00.0224219Z ##[group]Run source venv/bin/activate
 2022-11-01T21:05:00.0224911Z [36;1msource venv/bin/activate[0m
@@ -245,6 +289,9 @@ https://github.com/oguring/TDD-Example/actions
 ```
 
 ## [9번 로그](https://github.com/oguring/TDD-Example/actions/runs/3372926929/jobs/5596919980)
+
+refactoring 을 하며 마무리 짓습니다.
+
 ```bash
 2022-11-01T21:11:08.6879376Z ##[group]Run source venv/bin/activate
 2022-11-01T21:11:08.6880174Z [36;1msource venv/bin/activate[0m
@@ -267,3 +314,10 @@ https://github.com/oguring/TDD-Example/actions
 2022-11-01T21:11:11.1958871Z 
 2022-11-01T21:11:11.1959811Z ============================== 2 passed in 0.02s ===============================
 ```
+
+여기까지 따라와주셔서 감사합니다.
+
+
+TDD에 대한 이해에 도움이 되었으면 합니다.
+
+감사합니다.
